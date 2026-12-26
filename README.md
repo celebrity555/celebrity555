@@ -1,4 +1,9 @@
-<img src="./assets/tabby-lake.webp" width="100%" alt="celebrity555 · 月光落在湖面，一只长毛虎斑猫趴在码头的电脑旁打盹">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dock-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dock-day.svg">
+  <img src="./assets/dock-night.svg" width="100%" alt="celebrity555 · 湖畔实验室，长毛虎斑猫在码头上陪你写代码">
+</picture>
+
 
 ### 嗨，欢迎来我的实验室 👋
 
