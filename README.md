@@ -1,4 +1,4 @@
-<img src="./assets/lakeside.webp" width="100%" alt="celebrity555 · 月光落在湖面，一只橘白猫坐在码头的电脑旁">
+<img src="./assets/tabby-lake.webp" width="100%" alt="celebrity555 · 月光落在湖面，一只长毛虎斑猫趴在码头的电脑旁打盹">
 
 ### 嗨，欢迎来我的实验室 👋
 
