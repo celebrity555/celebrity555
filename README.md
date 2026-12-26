@@ -1,11 +1,15 @@
+<a href="https://celebrity555.github.io/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dock-night.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/dock-day.svg">
-  <img src="./assets/dock-night.svg" width="100%" alt="celebrity555 · 湖畔实验室，长毛虎斑猫在码头上陪你写代码">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dock-night.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/dock-day.svg?v=2">
+  <img src="./assets/dock-night.svg?v=2" width="100%" alt="celebrity555 · 湖畔实验室，长毛虎斑猫在码头上陪你写代码">
 </picture>
+</a>
 
 
-### 嗨，欢迎来我的实验室 👋
+### [去湖畔实验室逛逛 ↗](https://celebrity555.github.io/)
+
+点电脑看项目，去小屋读手记，或者摸摸在码头打盹的猫。
 
 我喜欢把自己碰到的小麻烦做成工具。最近，我想给「在我电脑上明明能跑」这句话找个下文。
 
